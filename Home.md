@@ -12,7 +12,7 @@ As you can see from the image, the sensors are represented by the 3 lines infron
 
 <img src="https://github.com/nahiyan/neurolution/blob/dev/docs/images/sensors.png" alt="drawing" width="30%" height="30%"/>
 
-- The line representing the right sensor is red because there is an obstacle within its range, it is giving a value of around 0.69 (obstacle is 69% along the sensor's range).
+- The line representing the right sensor is red, because there is an obstacle within its range. It's giving a value of around 0.69 (obstacle is 69% along the sensor's range).
 - The other two sensors are represented by green lines, as there are no obstacles on their ranges, and thus giving values of 0.
 
 # Cars
@@ -31,4 +31,6 @@ This is what the tracks look like in Neurolution (zoomed out):
 
 The neural networks (each controlling a car) evolve through generations. Each generation may contain a certain number of cars, inside each there is a neural network. The first generation consists of cars, with randomly generated neural network.
 
-Every generation of cars is tested, during which the cars are awarded a **fitness** value. The fitness value is based on the distance a car travels along with its speed.
+Every generation of cars is tested, during which the cars are awarded a **fitness** value. The fitness value is based on the distance a car travels, and its average speed.
+
+`Fitness value = Distance x Average Speed`
