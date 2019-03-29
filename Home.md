@@ -12,7 +12,8 @@ As you can see from the image, the sensors are represented by the 3 lines infron
 
 <img src="https://github.com/nahiyan/neurolution/blob/dev/docs/images/sensors.png" alt="drawing" width="30%" height="30%"/>
 
-The line representing the right sensor is red because there is an obstacle within its range, it is giving a value of around 0.69 (obstacle is 69% along the sensor's range). The other two sensors are represented by green lines, as there are no obstacles on their ranges, and thus giving values of 0.
+- The line representing the right sensor is red because there is an obstacle within its range, it is giving a value of around 0.69 (obstacle is 69% along the sensor's range).
+- The other two sensors are represented by green lines, as there are no obstacles on their ranges, and thus giving values of 0.
 
 # Cars
 
