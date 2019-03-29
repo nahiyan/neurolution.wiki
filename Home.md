@@ -4,5 +4,5 @@ Neurolution is a simulation where cars learn to drive through a curved track. Ea
 
 # Cars
 
-<img src="https://github.com/nahiyan/neurolution/blob/dev/docs/images/car.png" alt="drawing" width="50" height="50"/>
+<img src="https://github.com/nahiyan/neurolution/blob/dev/docs/images/car.png" alt="drawing" width="200" height="200"/>
 
