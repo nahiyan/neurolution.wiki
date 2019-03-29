@@ -34,3 +34,11 @@ The neural networks (each controlling a car) evolve through generations. Each ge
 Every generation of cars is tested, during which the cars are awarded a **fitness** value. The fitness value is based on the distance a car travels, and its average speed.
 
 `Fitness value = Distance x Average Speed`
+
+As you can guess, the cars which travel the furthest with the greatest speed are going to have the highest fitness values.
+
+After a generation of cars is tested, and each car in the generation is awarded a fitness value, a new generation of cars is created based off the old generation.
+
+Here's what happens:
+
+- Previous generation's cars are sorted according to their fitness values. The 
