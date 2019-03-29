@@ -11,4 +11,5 @@ This is what a car looks like in Neurolution:
 # Tracks
 
 This is what the tracks look like in Neurolution (zoomed out):
-<img src="https://github.com/nahiyan/neurolution/blob/dev/docs/images/tracks.png" alt="drawing" width="30%" height="30%"/>
+
+<img src="https://github.com/nahiyan/neurolution/blob/dev/docs/images/tracks.png" alt="drawing" width="100%" height="100%"/>
